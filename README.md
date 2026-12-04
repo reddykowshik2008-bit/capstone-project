@@ -1,7 +1,8 @@
 # BudgetPlanner AI
 
 A stylish Streamlit personal budget planner and expense tracker
-![Uploading Screenshot 2026-12-04 134721.png…]()
+<img width="724" height="392" alt="Screenshot 2026-12-04 134721" src="https://github.com/user-attachments/assets/16efde8b-f3ca-4f74-b4a3-551d9caf7730" />
+
 
 
 ## Features
